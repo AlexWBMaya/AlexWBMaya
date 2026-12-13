@@ -8,8 +8,8 @@
   <a href="mailto:alexwbmaia@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/E--mail-11151c?style=for-the-badge&logo=gmail&logoColor=3b82f6" alt="Email" />
   </a>
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-Em%20Constru%C3%A7%C3%A3o-11151c?style=for-the-badge&logo=vercel&logoColor=3b82f6" alt="Site" />
+  <a href="https://alexwbmaya.github.io/Portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-11151c?style=for-the-badge&logo=githubpages&logoColor=3b82f6" alt="Portfólio" />
   </a>
 </div>
 
